@@ -81,10 +81,10 @@ timer init_timer(void)
     return t;
 }
 
-/* Renvoit une différence de clock() en micro secondes*/
+/* Renvoit une différence de clock() en millisecondes*/
 double delta_t(clock_t *t1,clock_t *t2)
 {
-    double res = (((double)*t2 - (double)*t1) * 1000000)  / CLOCKS_PER_SEC;
+    double res = (((double)*t2 - (double)*t1) * 1000)  / CLOCKS_PER_SEC;
     free(t1); free(t2);
     t1 = t2 = NULL;
     return res;
