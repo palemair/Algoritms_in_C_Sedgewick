@@ -38,4 +38,12 @@ Chap 4 -> 07 & 08 : Je ne suis pas sur de comprendre le but de l'exercice.
 
 - [x] Chapitre 9 : Le tri rapide (Quicksort).
 
-- [ ] Chapitre 10 : Tris basiques.
+- [x] Chapitre 10 : Tris basiques.
+
+- [ ] Chapitre 11 : .
+
+- [ ] Chapitre 12 : .
+
+- [ ] Chapitre 13 : .
+
+## RECHERCHE
